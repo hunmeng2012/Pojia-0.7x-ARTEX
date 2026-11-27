@@ -1,0 +1,24 @@
+# API Key / 本地配置
+token.txt
+.env
+.env.*
+*.key
+*.pem
+
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 依赖 / 构建产物
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
+.venv/
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
