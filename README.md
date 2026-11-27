@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Pojia 破甲 0.7x · 无审查国产大模型" width="100%" />
+<img src="./assets/banner.svg" alt="Pojia 破甲 0.7x · 用在 AR TEX 上的无审查模型" width="100%" />
 
 # 破甲 POJIA · 0.7x
 
-**国产无审查大模型 · 不做内容审查对齐 · OpenAI 兼容中转**
+**用在 AR TEX 上的无审查模型 · 不做内容审查对齐 · OpenAI 兼容中转**
 
 「破甲」是名字，**无审查**才是本质；`0.7x` 是这一代的版本，也是我们的计费倍率。
 
