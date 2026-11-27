@@ -42,11 +42,11 @@
 
   <!-- 0.7x 徽标 -->
   <g filter="url(#glow)">
-    <rect x="64" y="208" width="196" height="72" rx="16" fill="url(#hot)" opacity="0.98"/>
+    <rect x="64" y="204" width="196" height="78" rx="16" fill="url(#hot)" opacity="0.98"/>
   </g>
-  <text x="80" y="238" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif"
+  <text x="84" y="234" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif"
         font-size="16" font-weight="700" fill="#1A0E05" letter-spacing="2">VERSION / RATE</text>
-  <text x="80" y="270" font-family="'Inter','Segoe UI',sans-serif"
+  <text x="84" y="268" font-family="'Inter','Segoe UI',sans-serif"
         font-size="38" font-weight="800" fill="#150B03">0.7x</text>
 
   <!-- chips -->
