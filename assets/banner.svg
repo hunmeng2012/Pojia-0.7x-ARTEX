@@ -35,6 +35,8 @@
   <!-- 左侧标题 -->
   <text x="64" y="118" font-family="'Noto Sans SC','Microsoft YaHei','PingFang SC',sans-serif"
         font-size="60" font-weight="800" fill="#FFFFFF" letter-spacing="2">破甲 POJIA</text>
+  <text x="432" y="117" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif"
+        font-size="34" font-weight="700" fill="#FFB37A" letter-spacing="1">· AR TEX 版</text>
   <text x="64" y="180" font-family="'Noto Sans SC','Microsoft YaHei','PingFang SC',sans-serif"
         font-size="26" font-weight="600" fill="#B9B4CC" letter-spacing="1">
     用在 AR TEX 上的无审查模型 · 不做内容审查对齐 · OpenAI 兼容中转
